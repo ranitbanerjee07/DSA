@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "5",
+    "title": "Longest Palindromic Substring",
+    "slug": "longest-palindromic-substring",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Dynamic-Programming",
+    "topics": [
+      "Dynamic-Programming",
+      "Two-Pointers"
+    ],
+    "rawTopics": [
+      "Two Pointers",
+      "String",
+      "Dynamic Programming",
+      "Manacher"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227622209",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-29T17:43:17.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "20c36bb5c6e71ce9040f18ee5cef6a861638cf4ae7b48bb75bbf2d022247bcd2",
+    "metrics": {
+      "memoryDisplay": "165 MB",
+      "memoryPercentile": 9.66390000000002,
+      "runtimeDisplay": "126 ms",
+      "runtimePercentile": 25.965500000000006
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Dynamic-Programming/LeetCode/Longest-Palindromic-Substring",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-29T18:33:23.227Z"
+  }
+}
