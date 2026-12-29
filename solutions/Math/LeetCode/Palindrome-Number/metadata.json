@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "9",
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "url": "https://leetcode.com/problems/palindrome-number/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Math",
+    "topics": [
+      "Math"
+    ],
+    "rawTopics": [
+      "Math"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227661553",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-29T18:36:31.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "5c505182d96a347e798636fa07d68a673d2a01bf8dc20cfa0e0e249541fb4c20",
+    "metrics": {
+      "runtimeDisplay": "4 ms",
+      "runtimePercentile": 92.4354,
+      "memoryDisplay": "8.5 MB",
+      "memoryPercentile": 80.15449999999998
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Math/LeetCode/Palindrome-Number",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-29T18:37:02.689Z"
+  }
+}
