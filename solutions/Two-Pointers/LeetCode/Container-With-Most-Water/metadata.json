@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "11",
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Two-Pointers",
+    "topics": [
+      "Two-Pointers",
+      "Greedy",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Two Pointers",
+      "Greedy"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227662816",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-29T18:38:51.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "6ac1d572aec2d4af676d4ffb618f84450abe825794d03dd6ee3fa22e9e7e2b89",
+    "metrics": {
+      "runtimeDisplay": "1 ms",
+      "runtimePercentile": 72.1764,
+      "memoryDisplay": "62.6 MB",
+      "memoryPercentile": 93.1924
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Two-Pointers/LeetCode/Container-With-Most-Water",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-29T18:38:57.093Z"
+  }
+}
