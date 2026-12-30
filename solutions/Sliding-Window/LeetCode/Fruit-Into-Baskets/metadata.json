@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "904",
+    "title": "Fruit Into Baskets",
+    "slug": "fruit-into-baskets",
+    "url": "https://leetcode.com/problems/fruit-into-baskets/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Hashing",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Hash Table",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228192759",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T13:43:20.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "71604938460d224c943e6c2ba6fd969fbec5023dcc19ee1f89a9b965f8e31274",
+    "metrics": {
+      "runtimeDisplay": "48 ms",
+      "runtimePercentile": 43.63889999999992,
+      "memoryDisplay": "84.5 MB",
+      "memoryPercentile": 88.39089999999996
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Fruit-Into-Baskets",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T13:43:31.177Z"
+  }
+}
