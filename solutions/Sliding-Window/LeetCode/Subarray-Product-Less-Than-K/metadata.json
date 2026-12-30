@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "713",
+    "title": "Subarray Product Less Than K",
+    "slug": "subarray-product-less-than-k",
+    "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search",
+      "Sliding Window",
+      "Prefix Sum"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228257047",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T15:19:44.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "6f41004ea6b3cbe654f2116474e697895af5b36e96504a9e1103fcda787c0fe0",
+    "metrics": {
+      "runtimeDisplay": "1 ms",
+      "runtimePercentile": 72.7178,
+      "memoryDisplay": "44.9 MB",
+      "memoryPercentile": 10.041399999999996
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Subarray-Product-Less-Than-K",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T15:19:54.490Z"
+  }
+}
