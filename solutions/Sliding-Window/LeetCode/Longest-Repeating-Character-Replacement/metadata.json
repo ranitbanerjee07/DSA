@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "424",
+    "title": "Longest Repeating Character Replacement",
+    "slug": "longest-repeating-character-replacement",
+    "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227932034",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T06:39:36.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "984103a02fcd2b00d8703aef4cf056e464cb503b44cb3863828c9ca192e4e16e",
+    "metrics": {
+      "runtimeDisplay": "10 ms",
+      "runtimePercentile": 31.392799999999987,
+      "memoryDisplay": "11 MB",
+      "memoryPercentile": 43.90960000000002
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Longest-Repeating-Character-Replacement",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T06:39:39.735Z"
+  }
+}
