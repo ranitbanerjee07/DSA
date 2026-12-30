@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "121",
+    "title": "Best Time to Buy and Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Dynamic-Programming",
+    "topics": [
+      "Dynamic-Programming",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227901252",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T06:00:16.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "6b363ae8e2b54d869faa878977c1fc3fdf84073800337cf80fe5d67be429f11f",
+    "metrics": {
+      "runtimeDisplay": "1 ms",
+      "runtimePercentile": 60.3096,
+      "memoryDisplay": "97.1 MB",
+      "memoryPercentile": 81.69560000000003
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Dynamic-Programming/LeetCode/Best-Time-To-Buy-And-Sell-Stock",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T06:00:19.340Z"
+  }
+}
