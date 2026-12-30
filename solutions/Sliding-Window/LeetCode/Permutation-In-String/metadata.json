@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "567",
+    "title": "Permutation in String",
+    "slug": "permutation-in-string",
+    "url": "https://leetcode.com/problems/permutation-in-string/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Two-Pointers",
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "Two Pointers",
+      "String",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228059824",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T09:56:45.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "5151b2eba604de69b2f1ec5676d2ba5f2d3f9859891efebf12f735b9d1164068",
+    "metrics": {
+      "runtimeDisplay": "2 ms",
+      "runtimePercentile": 75.4143,
+      "memoryDisplay": "10 MB",
+      "memoryPercentile": 52.18509999999999
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Permutation-In-String",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T09:56:50.900Z"
+  }
+}
