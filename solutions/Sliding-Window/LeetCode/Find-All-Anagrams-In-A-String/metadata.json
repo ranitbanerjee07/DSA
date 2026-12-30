@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "438",
+    "title": "Find All Anagrams in a String",
+    "slug": "find-all-anagrams-in-a-string",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228079967",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T10:26:15.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "9d37a4bbe92e852bd1d9414a4a9c943ecb0c83097b09e89e70118b1cc6a21808",
+    "metrics": {
+      "runtimeDisplay": "5 ms",
+      "runtimePercentile": 63.523599999999995,
+      "memoryDisplay": "11.5 MB",
+      "memoryPercentile": 38.3233
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Find-All-Anagrams-In-A-String",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T10:26:19.097Z"
+  }
+}
