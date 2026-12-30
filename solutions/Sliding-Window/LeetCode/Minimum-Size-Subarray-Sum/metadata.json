@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "209",
+    "title": "Minimum Size Subarray Sum",
+    "slug": "minimum-size-subarray-sum",
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search",
+      "Sliding Window",
+      "Prefix Sum"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228083510",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T10:31:53.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "77ea377699d15043c7b02d4e121cf4443c26ea5566309286459008a9c7f73756",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "41.9 MB",
+      "memoryPercentile": 25.73950000000002
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Minimum-Size-Subarray-Sum",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T10:31:57.393Z"
+  }
+}
