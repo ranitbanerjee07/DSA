@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "3",
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227923219",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T06:28:17.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "8e298b1ba9e35d9895497a8ab8b283a8e1aeb4d55b02964350db9daaec33045f",
+    "metrics": {
+      "runtimeDisplay": "300 ms",
+      "runtimePercentile": 30.102499999999974,
+      "memoryDisplay": "81 MB",
+      "memoryPercentile": 29.933999999999827
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Longest-Substring-Without-Repeating-Characters",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T06:28:31.997Z"
+  }
+}
