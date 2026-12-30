@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "2053",
+    "title": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
+    "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Hashing",
+    "topics": [
+      "Hashing",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227770406",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T00:57:47.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "27359739e17f5314b002286db9b08913945d1a58efd93943b23cd950115ab999",
+    "metrics": {
+      "runtimeDisplay": "7 ms",
+      "runtimePercentile": 65.4121,
+      "memoryDisplay": "18.3 MB",
+      "memoryPercentile": 64.51630000000002
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Hashing/LeetCode/Kth-Distinct-String-In-An-Array",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T12:37:39.016Z"
+  }
+}
