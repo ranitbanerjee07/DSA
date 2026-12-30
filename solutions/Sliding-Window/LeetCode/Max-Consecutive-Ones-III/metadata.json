@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "1004",
+    "title": "Max Consecutive Ones III",
+    "slug": "max-consecutive-ones-iii",
+    "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search",
+      "Sliding Window",
+      "Prefix Sum"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228217951",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T14:20:40.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "01510a4a5126b2583268502d3e58d51338d6c4230387bfb51ba0b44a61ce85d3",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "79.4 MB",
+      "memoryPercentile": 57.1647
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Max-Consecutive-Ones-III",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T14:20:46.114Z"
+  }
+}
