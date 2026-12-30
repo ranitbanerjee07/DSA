@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "643",
+    "title": "Maximum Average Subarray I",
+    "slug": "maximum-average-subarray-i",
+    "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2227889193",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-30T05:43:34.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "e46922c4a82e5447f9df6ef1b114ae1666c1820f1c9608b09b078e0afc523e8e",
+    "metrics": {
+      "runtimeDisplay": "2 ms",
+      "runtimePercentile": 47.095600000000005,
+      "memoryDisplay": "113.5 MB",
+      "memoryPercentile": 76.17609999999999
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Maximum-Average-Subarray-I",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-30T05:43:38.078Z"
+  }
+}
