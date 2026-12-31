@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "76",
+    "title": "Minimum Window Substring",
+    "slug": "minimum-window-substring",
+    "url": "https://leetcode.com/problems/minimum-window-substring/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "hard",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228881948",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-31T12:56:01.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "0cd9e54c94bb03cb134828bfd6f0952deb41d73866025db43744a5f61d8631fa",
+    "metrics": {
+      "runtimeDisplay": "13 ms",
+      "runtimePercentile": 33.85130000000001,
+      "memoryDisplay": "11.2 MB",
+      "memoryPercentile": 91.27359999999997
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Minimum-Window-Substring",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-31T12:56:05.248Z"
+  }
+}
