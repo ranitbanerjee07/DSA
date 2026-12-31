@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "239",
+    "title": "Sliding Window Maximum",
+    "slug": "sliding-window-maximum",
+    "url": "https://leetcode.com/problems/sliding-window-maximum/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "hard",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Heap",
+      "Queue",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Queue",
+      "Sliding Window",
+      "Heap (Priority Queue)",
+      "Monotonic Queue",
+      "Range Minimum/Maximum Query"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228975049",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-31T15:48:06.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "eed3f59f7adfd85e851bfbc45cfe1457334e85926871dfc1c70bd65720511e61",
+    "metrics": {
+      "runtimeDisplay": "24 ms",
+      "runtimePercentile": 75.45770000000003,
+      "memoryDisplay": "139 MB",
+      "memoryPercentile": 82.89460000000005
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Sliding-Window-Maximum",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-31T15:48:12.825Z"
+  }
+}
