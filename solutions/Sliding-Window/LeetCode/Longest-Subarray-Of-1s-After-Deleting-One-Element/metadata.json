@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "1493",
+    "title": "Longest Subarray of 1's After Deleting One Element",
+    "slug": "longest-subarray-of-1s-after-deleting-one-element",
+    "url": "https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Sliding-Window",
+    "topics": [
+      "Sliding-Window",
+      "Dynamic-Programming",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Dynamic Programming",
+      "Sliding Window"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2228864560",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2026-12-31T12:19:55.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "44c6e7ef4225dd4670205df2093bc78e3ef61c2873751c415d73a20f1fd15e03",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "69.9 MB",
+      "memoryPercentile": 56.7257
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Sliding-Window/LeetCode/Longest-Subarray-Of-1s-After-Deleting-One-Element",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2026-12-31T12:19:58.746Z"
+  }
+}
