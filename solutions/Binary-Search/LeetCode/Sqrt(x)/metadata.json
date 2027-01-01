@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "69",
+    "title": "Sqrt(x)",
+    "slug": "sqrtx",
+    "url": "https://leetcode.com/problems/sqrtx/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Math"
+    ],
+    "rawTopics": [
+      "Math",
+      "Binary Search",
+      "Newton's Method"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229240464",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-01T05:48:45.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "99f67573cb2e7a48a00ffd508e7e48c513b5753bf4dfa9c77524dd648ee3e16f",
+    "metrics": {
+      "runtimeDisplay": "2 ms",
+      "runtimePercentile": 23.321500000000004,
+      "memoryDisplay": "8.6 MB",
+      "memoryPercentile": 16.927400000000006
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Sqrt(x)",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-01T05:48:49.484Z"
+  }
+}
