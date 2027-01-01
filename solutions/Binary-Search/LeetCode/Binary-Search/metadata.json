@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "704",
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229185930",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-01T03:37:13.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "6d62f092cd612e8aeec44305e7525326e5f231e4978f5ba433a8bb677a235f96",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "31.2 MB",
+      "memoryPercentile": 50.0393
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Binary-Search",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-01T03:37:17.292Z"
+  }
+}
