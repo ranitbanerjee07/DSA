@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "367",
+    "title": "Valid Perfect Square",
+    "slug": "valid-perfect-square",
+    "url": "https://leetcode.com/problems/valid-perfect-square/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Math"
+    ],
+    "rawTopics": [
+      "Math",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229445579",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-01T12:23:55.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "f24ebd8ac68b4844121c1f41580a4637309445f69bf7dfda0527ffe1bb1695a7",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "7.7 MB",
+      "memoryPercentile": 32.4615
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Valid-Perfect-Square",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-01T12:23:59.749Z"
+  }
+}
