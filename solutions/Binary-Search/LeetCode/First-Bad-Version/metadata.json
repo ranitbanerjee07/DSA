@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "278",
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "url": "https://leetcode.com/problems/first-bad-version/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search"
+    ],
+    "rawTopics": [
+      "Binary Search",
+      "Interactive"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229232742",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-01T05:33:10.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "f8ec3df92f48c88a6adf929d3ed55f7145c7152fa1afebeef73bf3635d33d57f",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "7.7 MB",
+      "memoryPercentile": 98.0285
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/First-Bad-Version",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-01T05:33:14.742Z"
+  }
+}
