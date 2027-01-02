@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "81",
+    "title": "Search in Rotated Sorted Array II",
+    "slug": "search-in-rotated-sorted-array-ii",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2230218294",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-02T12:13:38.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "ea5c65e9a81500e3daa728f295257aa43da8d7a097a44b4ad9a5e46312a291b1",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "17.9 MB",
+      "memoryPercentile": 38.51439999999999
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Search-In-Rotated-Sorted-Array-II",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-02T12:14:03.124Z"
+  }
+}
