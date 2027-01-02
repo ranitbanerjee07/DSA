@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "1796",
+    "title": "Second Largest Digit in a String",
+    "slug": "second-largest-digit-in-a-string",
+    "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "easy",
+    "rating": null,
+    "canonicalTopic": "Hashing",
+    "topics": [
+      "Hashing"
+    ],
+    "rawTopics": [
+      "Hash Table",
+      "String"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229865200",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-02T02:27:02.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "4e928192b176938b38646b556e8db0d314fda26399cbce3fa60315cec53d4cc6",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "9.3 MB",
+      "memoryPercentile": 78.9743
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Hashing/LeetCode/Second-Largest-Digit-In-A-String",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-02T02:27:07.361Z"
+  }
+}
