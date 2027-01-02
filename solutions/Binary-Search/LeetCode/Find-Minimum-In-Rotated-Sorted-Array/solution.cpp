@@ -7,7 +7,7 @@ public:
         while(l<r){
             int mid=l+(r-l)/2;
 
-            if(nums[r]<nums[mid]){
+            if(nums[mid]>nums[r]){
                 l=mid+1;
             } else {
                 r=mid;
