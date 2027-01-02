@@ -21,18 +21,18 @@
     "topicSource": "metadata_rule"
   },
   "submission": {
-    "id": "2229873841",
+    "id": "2229876727",
     "status": "Accepted",
     "verdict": "accepted",
     "language": "cpp",
     "languageRaw": "cpp",
     "fileExtension": "cpp",
-    "submittedAt": "2027-01-02T02:55:13.000Z",
+    "submittedAt": "2027-01-02T03:03:32.000Z",
     "codeProvenance": "server_submission_api",
-    "codeHash": "3554449a24efe7ffce6cceac95d01d8ca8421a746a5e54779756d3409505e03c",
+    "codeHash": "8de890bed4c26519adaf9556e82d9a6c1167e1388efb6e6731065240cd17e771",
     "metrics": {
-      "runtimeDisplay": "1 ms",
-      "runtimePercentile": 5.531599999999997,
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
       "memoryDisplay": "14 MB",
       "memoryPercentile": 58.92070000000001
     }
@@ -51,6 +51,6 @@
   },
   "sync": {
     "source": "dsa-sync",
-    "syncedAt": "2027-01-02T02:55:16.817Z"
+    "syncedAt": "2027-01-02T03:03:35.972Z"
   }
 }
