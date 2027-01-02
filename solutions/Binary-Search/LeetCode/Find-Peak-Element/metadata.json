@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "162",
+    "title": "Find Peak Element",
+    "slug": "find-peak-element",
+    "url": "https://leetcode.com/problems/find-peak-element/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2230212271",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-02T12:03:14.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "7e4b88fefddb44141a128b1681a6b4e95daaaea2950e11b488a85caea35dc751",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "12.8 MB",
+      "memoryPercentile": 18.375600000000013
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Find-Peak-Element",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-02T12:03:18.692Z"
+  }
+}
