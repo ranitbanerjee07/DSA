@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "153",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229873841",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-02T02:55:13.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "3554449a24efe7ffce6cceac95d01d8ca8421a746a5e54779756d3409505e03c",
+    "metrics": {
+      "runtimeDisplay": "1 ms",
+      "runtimePercentile": 5.531599999999997,
+      "memoryDisplay": "14 MB",
+      "memoryPercentile": 58.92070000000001
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Find-Minimum-In-Rotated-Sorted-Array",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-02T02:55:16.817Z"
+  }
+}
