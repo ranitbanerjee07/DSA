@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "problem": {
+    "id": "34",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+    "platform": "leetcode",
+    "platformDisplay": "LeetCode",
+    "difficulty": "medium",
+    "rating": null,
+    "canonicalTopic": "Binary-Search",
+    "topics": [
+      "Binary-Search",
+      "Arrays"
+    ],
+    "rawTopics": [
+      "Array",
+      "Binary Search"
+    ],
+    "topicSource": "metadata_rule"
+  },
+  "submission": {
+    "id": "2229867814",
+    "status": "Accepted",
+    "verdict": "accepted",
+    "language": "cpp",
+    "languageRaw": "cpp",
+    "fileExtension": "cpp",
+    "submittedAt": "2027-01-02T02:35:58.000Z",
+    "codeProvenance": "server_submission_api",
+    "codeHash": "ee577fcf841be2cc4d223212237934f2a1d13b62dc57dbb465e9ace0d41e074d",
+    "metrics": {
+      "runtimeDisplay": "0 ms",
+      "runtimePercentile": 100,
+      "memoryDisplay": "17.6 MB",
+      "memoryPercentile": 39.919200000000004
+    }
+  },
+  "files": {
+    "folderPath": "solutions/Binary-Search/LeetCode/Find-First-And-Last-Position-Of-Element-In-Sorted-Array",
+    "solution": "solution.cpp",
+    "readme": "README.md",
+    "metadata": "metadata.json"
+  },
+  "analysis": {
+    "approach": null,
+    "timeComplexity": null,
+    "spaceComplexity": null,
+    "documented": false
+  },
+  "sync": {
+    "source": "dsa-sync",
+    "syncedAt": "2027-01-02T02:36:02.102Z"
+  }
+}
